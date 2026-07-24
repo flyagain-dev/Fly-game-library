@@ -1,5 +1,16 @@
+# Python
 app/__pycache__/
-*.pyc
+*.py[cod]
+
+# Virtual environment
 .venv/
+venv/
+
+# Environment variables
 .env
+
+# VS Code
 .vscode/
+
+# macOS
+.DS_Store
